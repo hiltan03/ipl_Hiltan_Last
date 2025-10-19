@@ -1,0 +1,128 @@
+# ----------LOGIN & REGISTER----------------
+
+# POST http://localhost:5000/user/register
+# Content-Type: application/json
+
+# {
+#     "fullName": "Hiltan",
+#     "username": "Hiltan03",
+#     "password": "Hiltan@123",
+#     "email": "hiltan334@gamil.com",
+#     "role": "ADMIN"
+# }
+
+
+# POST http://localhost:5000/user/login
+# Content-Type: application/json
+
+# {
+#     "username": "Hiltan03",
+#     "password": "Hiltan@123"
+# }
+
+
+# eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJIaWx0YW4wMyIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc2MDg4NDA3NywiZXhwIjoxNzYwOTcwNDc3fQ.wk9luSvlq8peW_Gq2LRLVJ0ncVs-SikZCHIfKXjQzx0KVqNidHsOuipNByKFtSnZt51d90PxBjWe1AKZhKd8Tg
+
+
+
+# --------------------MATCH CONTROLLER-------------------------
+
+//get , getById , post , put , delete ,deleteBy Id Done......
+
+# DELETE  http://localhost:5000/match/12
+# Content-Type: application/json
+# Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJIaWx0YW4wMyIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc2MDg4NTcwOSwiZXhwIjoxNzYwOTcyMTA5fQ.2_ctNSas5-4Xjbx1Ii5KVKHyqhC5OQhvK2eDaZg0UEGzTDTC221Q4jAcXp77NKA5jTFaEo5cb2-RBOmLjNL7iQ
+
+# {
+#     "firstTeam":{
+#         "teamId": 13
+#     },
+#     "secondTeam":{
+#         "teamId": 7
+#     },
+#     "matchDate": "2025-10-20",
+#     "venue": "Che",
+#     "result": "Team RCB won",
+#     "status": "Completed",
+#     "winnerTeam": {
+#       "teamId": 7
+#     }
+# }
+
+# eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJIaWx0YW4wMyIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc2MDg4NTcwOSwiZXhwIjoxNzYwOTcyMTA5fQ.2_ctNSas5-4Xjbx1Ii5KVKHyqhC5OQhvK2eDaZg0UEGzTDTC221Q4jAcXp77NKA5jTFaEo5cb2-RBOmLjNL7iQ
+
+
+
+# -------------------TEAM CONTROLLER------------------
+
+//get , getById , post , put , delete ,deleteBy Id Done......
+
+# PUT  http://localhost:5000/team/20
+# Content-Type: application/json
+# Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJIaWx0YW4wMyIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc2MDg4NTcwOSwiZXhwIjoxNzYwOTcyMTA5fQ.2_ctNSas5-4Xjbx1Ii5KVKHyqhC5OQhvK2eDaZg0UEGzTDTC221Q4jAcXp77NKA5jTFaEo5cb2-RBOmLjNL7iQ
+
+# {
+#     "teamName": "DC",
+#     "location":"Delhi",
+#     "ownerName": "Rishabh Pant",
+#     "establishmentYear": 2015
+# }
+
+
+# -----------CRICKET CONTROLLER----------------
+
+//get , getById , post , put , delete ,deleteBy Id Done......
+
+# Post http://localhost:5000/cricketer
+# Content-Type: application/json
+# Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJIaWx0YW4wMyIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc2MDg4NTcwOSwiZXhwIjoxNzYwOTcyMTA5fQ.2_ctNSas5-4Xjbx1Ii5KVKHyqhC5OQhvK2eDaZg0UEGzTDTC221Q4jAcXp77NKA5jTFaEo5cb2-RBOmLjNL7iQ
+
+# {
+#     "team":{
+#         "teamId": 13
+#     },
+#     "cricketerName": "Sky",
+#     "age": 29,
+#     "nationality": "Indian",
+#     "experience": 7,
+#     "role": "Indian Captian",
+#     "totalRuns": 2500,
+#     "totalWickets": 20
+# }
+
+
+# ---------------TICKET BOOKING---------------
+
+# post , deleteBY Id , get by email is done.......
+
+# GET http://localhost:5000/ticket/user/Ticketbooking@Gmail.com
+# Content-Type: application/json
+# Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJIaWx0YW4wMyIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc2MDg4NTcwOSwiZXhwIjoxNzYwOTcyMTA5fQ.2_ctNSas5-4Xjbx1Ii5KVKHyqhC5OQhvK2eDaZg0UEGzTDTC221Q4jAcXp77NKA5jTFaEo5cb2-RBOmLjNL7iQ
+
+# {
+#     "email": "Ticketbooking123@Gmail.com",
+#     "numberOfTickets": 2,
+#     "match":{
+#         "matchId": 14
+#     }
+# }
+
+# ----------------VOTE----------------
+
+# Post , Get , Get count of vote for category is done........
+
+# Get http://localhost:5000/vote/count
+# Content-Type: application/json
+# Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJIaWx0YW4wMyIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc2MDg4NTcwOSwiZXhwIjoxNzYwOTcyMTA5fQ.2_ctNSas5-4Xjbx1Ii5KVKHyqhC5OQhvK2eDaZg0UEGzTDTC221Q4jAcXp77NKA5jTFaEo5cb2-RBOmLjNL7iQ
+
+# {
+#     "email": "Votedhoni@gmail.com",
+#     "category": "Team",
+#     "cricketer":{
+#         "cricketerId": 18
+#     },
+#     "team":{
+#         "teamId": 6
+#     }
+# }
+
