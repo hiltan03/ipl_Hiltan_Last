@@ -25,9 +25,14 @@ public class Configurations
             public void addCorsMappings(CorsRegistry registry) 
             {
                 registry.addMapping("/**")
+<<<<<<< HEAD
                         .allowedOriginPatterns("*")
                         .allowedMethods("GET", "POST", "DELETE", "PUT","OPTION")
                         //.allowedOrigins("*")
+=======
+                        .allowedMethods("GET", "POST", "DELETE", "PUT")
+                        .allowedOrigins("*")
+>>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
                         .allowedHeaders("*")
                         .allowCredentials(true);
             }   

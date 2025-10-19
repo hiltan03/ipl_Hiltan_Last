@@ -31,7 +31,10 @@ public class TicketBooking
 
     public TicketBooking(String email, Match match, Integer numberOfTickets) {
         this.email = email;
+<<<<<<< HEAD
         this.match = new Match();
+=======
+>>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
         this.match = match;
         this.numberOfTickets = numberOfTickets;
     }
@@ -50,7 +53,10 @@ public class TicketBooking
     public TicketBooking(Integer bookingId, String email, Match match, Integer numberOfTickets) {
         this.bookingId = bookingId;
         this.email = email;
+<<<<<<< HEAD
         this.match = new Match();
+=======
+>>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
         this.match = match;
         this.numberOfTickets = numberOfTickets;
     }

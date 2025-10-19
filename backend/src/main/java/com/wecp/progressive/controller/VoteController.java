@@ -39,6 +39,11 @@ public class VoteController
         return new ResponseEntity<>(voteService.createVote(vote), HttpStatus.CREATED);
     }
 
+<<<<<<< HEAD
+=======
+    // Each key (k) represents a category (categories - “Team”, “Batsman”, “Bowler”, “All-rounder” and “Wicketkeeper”)
+    // and each value (v) represents the total number of votes for that category.
+>>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
     @GetMapping("/count")
     public ResponseEntity<Map<String, Long>> getVotesCountOfAllCategories() 
     {

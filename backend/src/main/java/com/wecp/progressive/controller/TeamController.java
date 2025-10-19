@@ -60,9 +60,14 @@ public class TeamController {
     }
 
     @GetMapping("/{teamId}")
+<<<<<<< HEAD
     public ResponseEntity<Team> getTeamById(@PathVariable int teamId) {        
         Team team = teamServiceImplJpa.getTeamById(teamId);
         team.setTeamId(teamId);
+=======
+    public ResponseEntity<Team> getTeamById(@PathVariable int teamId) {
+        Team team = teamServiceImplJpa.getTeamById(teamId);
+>>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
         return new ResponseEntity<>(team, HttpStatus.OK);
     }
 
@@ -75,7 +80,10 @@ public class TeamController {
 
     @PutMapping("/{teamId}")
     public ResponseEntity<Void> updateTeam(@PathVariable int teamId, @RequestBody Team team) {
+<<<<<<< HEAD
         team.setTeamId(teamId);
+=======
+>>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
         teamServiceImplJpa.updateTeam(team);
         return  new ResponseEntity<>(HttpStatus.OK);
     }

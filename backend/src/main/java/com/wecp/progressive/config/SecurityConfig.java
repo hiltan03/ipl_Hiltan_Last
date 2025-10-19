@@ -1,7 +1,10 @@
 package com.wecp.progressive.config;
 
+<<<<<<< HEAD
 import java.util.List;
 
+=======
+>>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -15,9 +18,12 @@ import org.springframework.security.config.http.SessionCreationPolicy;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
+<<<<<<< HEAD
 import org.springframework.web.cors.CorsConfiguration;
 import org.springframework.web.cors.CorsConfigurationSource;
 import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
+=======
+>>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
 
 import com.wecp.progressive.jwt.JwtRequestFilter;
 import com.wecp.progressive.service.impl.UserLoginServiceImpl;
@@ -52,6 +58,7 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter
                 //.anyRequest().permitAll() // Allow all requests without authentication
                 .antMatchers(HttpMethod.POST, "/user/register", "/user/login").permitAll()
                 .antMatchers(HttpMethod.GET, "/team", "/team/**", "/cricketer", "/cricketer/**", "/match", "/match**").hasAuthority("USER")
+<<<<<<< HEAD
                 //.antMatchers(HttpMethod.GET,"cri")
                 .antMatchers(HttpMethod.POST, "/vote", "/ticket").hasAuthority("USER")
                // .antMatchers(HttpMethod.POST, "/vote", "/team/**", "/cricketer/", "/match").hasAuthority("ADMIN")
@@ -77,6 +84,13 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter
 
 
 
+=======
+                .antMatchers(HttpMethod.POST, "/vote", "/ticket").hasAuthority("USER")
+                .antMatchers(HttpMethod.POST, "/vote", "/team/**", "/cricketer/", "/match").hasAuthority("ADMIN")
+                .antMatchers(HttpMethod.PUT, "/team**", "/cricketer/**", "/match/**").hasAuthority("ADMIN")
+                .antMatchers(HttpMethod.DELETE, "/team/**", "/cricketer/**", "/match/**").hasAuthority("ADMIN")
+                .antMatchers(HttpMethod.GET, "/vote/**", "/ticket/**").hasAuthority("ADMIN")
+>>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
                 .anyRequest().authenticated()
                 .and()
                 .csrf().disable()
@@ -96,6 +110,7 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter
     // {
     //     return (new BCryptPasswordEncoder());
     // }
+<<<<<<< HEAD
     @Bean
     public CorsConfigurationSource corsConfigurationSource(){
         CorsConfiguration configuration = new CorsConfiguration();
@@ -107,5 +122,7 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter
         source.registerCorsConfiguration("/**", configuration);
         return source;
     }
+=======
+>>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
 
 }
