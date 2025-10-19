@@ -20,7 +20,7 @@
 #     "password": "Hiltan@123"
 # }
 
-
+# eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJIaWx0YW4wMyIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc2MDkwODQ3OSwiZXhwIjoxNzYwOTk0ODc5fQ.13QYwW7clge_AEH-8LDFU1LC7DNsOe9hCaHIb57RjDF_liKywCTPHvQSxkBZqPRxZ2S100e9Tyz0ulx1Ktnxug
 # eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJIaWx0YW4wMyIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc2MDg4NDA3NywiZXhwIjoxNzYwOTcwNDc3fQ.wk9luSvlq8peW_Gq2LRLVJ0ncVs-SikZCHIfKXjQzx0KVqNidHsOuipNByKFtSnZt51d90PxBjWe1AKZhKd8Tg
 
 
@@ -29,23 +29,23 @@
 
 //get , getById , post , put , delete ,deleteBy Id Done......
 
-# DELETE  http://localhost:5000/match/12
-# Content-Type: application/json
-# Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJIaWx0YW4wMyIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc2MDg4NTcwOSwiZXhwIjoxNzYwOTcyMTA5fQ.2_ctNSas5-4Xjbx1Ii5KVKHyqhC5OQhvK2eDaZg0UEGzTDTC221Q4jAcXp77NKA5jTFaEo5cb2-RBOmLjNL7iQ
+GET http://localhost:5000/match
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJIaWx0YW4wMyIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc2MDkwODQ3OSwiZXhwIjoxNzYwOTk0ODc5fQ.13QYwW7clge_AEH-8LDFU1LC7DNsOe9hCaHIb57RjDF_liKywCTPHvQSxkBZqPRxZ2S100e9Tyz0ulx1Ktnxug
 
 # {
 #     "firstTeam":{
-#         "teamId": 13
+#         "teamId": 3
 #     },
 #     "secondTeam":{
-#         "teamId": 7
+#         "teamId": 4
 #     },
 #     "matchDate": "2025-10-20",
 #     "venue": "Che",
-#     "result": "Team RCB won",
+#     "result": "Team csk won",
 #     "status": "Completed",
 #     "winnerTeam": {
-#       "teamId": 7
+#       "teamId": 4
 #     }
 # }
 
@@ -57,15 +57,15 @@
 
 //get , getById , post , put , delete ,deleteBy Id Done......
 
-# PUT  http://localhost:5000/team/20
+# POST http://localhost:5000/team
 # Content-Type: application/json
-# Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJIaWx0YW4wMyIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc2MDg4NTcwOSwiZXhwIjoxNzYwOTcyMTA5fQ.2_ctNSas5-4Xjbx1Ii5KVKHyqhC5OQhvK2eDaZg0UEGzTDTC221Q4jAcXp77NKA5jTFaEo5cb2-RBOmLjNL7iQ
+# Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJIaWx0YW4wMyIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc2MDkwODQ3OSwiZXhwIjoxNzYwOTk0ODc5fQ.13QYwW7clge_AEH-8LDFU1LC7DNsOe9hCaHIb57RjDF_liKywCTPHvQSxkBZqPRxZ2S100e9Tyz0ulx1Ktnxug
 
 # {
-#     "teamName": "DC",
-#     "location":"Delhi",
-#     "ownerName": "Rishabh Pant",
-#     "establishmentYear": 2015
+#     "teamName": "mi",
+#     "location":"Chennai",
+#     "ownerName": "Dhoni",
+#     "establishmentYear": 2004
 # }
 
 
@@ -73,9 +73,9 @@
 
 //get , getById , post , put , delete ,deleteBy Id Done......
 
-# Post http://localhost:5000/cricketer
-# Content-Type: application/json
-# Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJIaWx0YW4wMyIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc2MDg4NTcwOSwiZXhwIjoxNzYwOTcyMTA5fQ.2_ctNSas5-4Xjbx1Ii5KVKHyqhC5OQhvK2eDaZg0UEGzTDTC221Q4jAcXp77NKA5jTFaEo5cb2-RBOmLjNL7iQ
+GET http://localhost:5000/cricketer/4
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJIaWx0YW4wMyIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc2MDkwNzQyOSwiZXhwIjoxNzYwOTkzODI5fQ.US-YlrhYNQjqHcS41ze2G7bB-O_wnmc250JVMyqaecv5PXfP7NLZUWevreto62dT_2BwnRNL0qaJCohwyhwM5A
 
 # {
 #     "team":{
@@ -125,4 +125,4 @@
 #         "teamId": 6
 #     }
 # }
-
+# eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJIaWx0YW4wMyIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc2MDkwNzQyOSwiZXhwIjoxNzYwOTkzODI5fQ.US-YlrhYNQjqHcS41ze2G7bB-O_wnmc250JVMyqaecv5PXfP7NLZUWevreto62dT_2BwnRNL0qaJCohwyhwM5A

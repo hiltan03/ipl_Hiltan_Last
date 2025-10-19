@@ -1,4 +1,5 @@
 package com.wecp.progressive.config;
+
 import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
@@ -14,7 +15,6 @@ import org.springframework.security.config.http.SessionCreationPolicy;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
-
 import org.springframework.web.cors.CorsConfiguration;
 import org.springframework.web.cors.CorsConfigurationSource;
 import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
@@ -50,40 +50,27 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter
         http.cors().and()
                 .authorizeRequests()
                 //.anyRequest().permitAll() // Allow all requests without authentication
-                .antMatchers(HttpMethod.POST, "/user/register", "/user/login").permitAll()
-                .antMatchers(HttpMethod.GET, "/team", "/team/**", "/cricketer", "/cricketer/**", "/match", "/match**").hasAuthority("USER")
-                //.antMatchers(HttpMethod.GET,"cri")
-                .antMatchers(HttpMethod.POST, "/vote", "/ticket").hasAuthority("USER")
-               // .antMatchers(HttpMethod.POST, "/vote", "/team/**", "/cricketer/", "/match").hasAuthority("ADMIN")
-                .antMatchers(HttpMethod.POST,"/vote").hasAuthority("ADMIN")
+                .antMatchers(HttpMethod.POST, "/user/register", "/user/login").permitAll()    
                 .antMatchers(HttpMethod.POST,"/team").hasAuthority("ADMIN")
                 .antMatchers(HttpMethod.POST,"/cricketer").hasAuthority("ADMIN")
-                .antMatchers(HttpMethod.POST,"/ticket").hasAuthority("ADMIN")
                 .antMatchers(HttpMethod.POST,"/match").hasAuthority("ADMIN")
+                .antMatchers(HttpMethod.GET, "/team", "/team/**", "/cricketer", "/cricketer/**", "/match", "/match**").hasAnyAuthority("ADMIN","USER")
 
-                //.antMatchers(HttpMethod.PUT, "/team**", "/cricketer/**", "/match/**").hasAuthority("ADMIN")
-                .antMatchers(HttpMethod.PUT,"/cricketer/**").hasAuthority("ADMIN")
-                .antMatchers(HttpMethod.PUT,"/team/**").hasAuthority("ADMIN")
-                .antMatchers(HttpMethod.PUT,"/match/**").hasAuthority("ADMIN")
-                .antMatchers(HttpMethod.DELETE, "/team/**", "/cricketer/**", "/match/**").hasAuthority("ADMIN")
-                //.antMatchers(HttpMethod.GET, "/vote/**", "/ticket/**").hasAuthority("ADMIN")
-                .antMatchers(HttpMethod.GET,"/ticket/**").hasAuthority("ADMIN")
-                .antMatchers(HttpMethod.GET, "/cricketer/**").hasAuthority("ADMIN")
-                .antMatchers(HttpMethod.GET, "/cricketer").hasAuthority("ADMIN")
-                .antMatchers(HttpMethod.GET, "/match/**").hasAuthority("ADMIN")
-                .antMatchers(HttpMethod.GET, "/match").hasAuthority("ADMIN")
-                .antMatchers(HttpMethod.GET, "/team/**").hasAuthority("ADMIN")
-                .antMatchers(HttpMethod.GET, "/team").hasAuthority("ADMIN")
-                .antMatchers(HttpMethod.POST, "/vote", "/ticket").hasAuthority("USER")
-                .antMatchers(HttpMethod.POST, "/vote", "/team/**", "/cricketer/", "/match").hasAuthority("ADMIN")
+                // .antMatchers(HttpMethod.POST, "/vote", "/team/**", "/cricketer/", "/match").hasAuthority("ADMIN")
+                 .antMatchers(HttpMethod.POST,"/vote").hasAuthority("ADMIN")
                 .antMatchers(HttpMethod.PUT, "/team**", "/cricketer/**", "/match/**").hasAuthority("ADMIN")
                 .antMatchers(HttpMethod.DELETE, "/team/**", "/cricketer/**", "/match/**").hasAuthority("ADMIN")
                 .antMatchers(HttpMethod.GET, "/vote/**", "/ticket/**").hasAuthority("ADMIN")
-            //    .antMatchers(HttpMethod.POST, "/vote", "/ticket").hasAuthority("USER")
-            //     .antMatchers(HttpMethod.POST, "/vote", "/team/**", "/cricketer/", "/match").hasAuthority("ADMIN")
-            //     .antMatchers(HttpMethod.PUT, "/team**", "/cricketer/**", "/match/**").hasAuthority("ADMIN")
-            //     .antMatchers(HttpMethod.DELETE, "/team/**", "/cricketer/**", "/match/**").hasAuthority("ADMIN")
-            //     .antMatchers(HttpMethod.GET, "/vote/**", "/ticket/**").hasAuthority("ADMIN")
+                .antMatchers(HttpMethod.GET, "/team").hasAuthority("ADMIN")
+                .antMatchers(HttpMethod.GET,  "/cricketer").hasAuthority("ADMIN")
+                .antMatchers(HttpMethod.GET,  "/match").hasAuthority("ADMIN")
+                .antMatchers(HttpMethod.GET,"/team/**").hasAuthority("ADMIN")
+                .antMatchers(HttpMethod.GET, "/cricketer/**").hasAuthority("ADMIN")
+                .antMatchers(HttpMethod.GET,  "/match**").hasAuthority("ADMIN")
+                .antMatchers(HttpMethod.POST, "/vote", "/ticket").hasAuthority("USER")
+
+
+
                 .anyRequest().authenticated()
                 .and()
                 .csrf().disable()
