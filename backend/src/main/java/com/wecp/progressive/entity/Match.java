@@ -29,20 +29,12 @@ public class Match
     private Integer matchId;
 
     @ManyToOne(cascade = CascadeType.MERGE)
-<<<<<<< HEAD
     //@JsonIgnore
-=======
-    @JsonIgnore
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
     @JoinColumn(name = "first_team_id", nullable = false)
     private Team firstTeam;
 
     @ManyToOne(cascade = CascadeType.MERGE)
-<<<<<<< HEAD
     //@JsonIgnore
-=======
-    @JsonIgnore
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
     @JoinColumn(name = "second_team_id", nullable = false)
     private Team secondTeam;
 
@@ -55,11 +47,7 @@ public class Match
     private String status;
 
     @ManyToOne(cascade = CascadeType.MERGE)
-<<<<<<< HEAD
     //@JsonIgnore
-=======
-    @JsonIgnore
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
     @JoinColumn(name = "winner_team_id")
     private Team winnerTeam;
 
@@ -72,65 +60,47 @@ public class Match
 
     public Match(Integer firstTeamId, Integer secondTeamId, Date matchDate, String venue, String result, String status,
     Integer winnerTeamId) {
-<<<<<<< HEAD
         this.firstTeam = new Team();
         this.firstTeam.setTeamId(firstTeamId);
         this.secondTeam = new Team();
-=======
         this.firstTeam.setTeamId(firstTeamId);
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
         this.secondTeam.setTeamId(secondTeamId);
         this.matchDate = matchDate;
         this.venue = venue;
         this.result = result;
         this.status = status;
-<<<<<<< HEAD
         this.winnerTeam = new Team();
-=======
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
         this.winnerTeam.setTeamId(winnerTeamId);
     }
 
     public Match(Integer matchId, Integer firstTeamId, Integer secondTeamId, Date matchDate, String venue, String result,
             String status, Integer winnerTeamId) {
         this.matchId = matchId;
-<<<<<<< HEAD
         this.firstTeam = new Team();
         this.firstTeam.setTeamId(firstTeamId);
         this.secondTeam = new Team();
-=======
         this.firstTeam.setTeamId(firstTeamId);
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
         this.secondTeam.setTeamId(secondTeamId);
         this.matchDate = matchDate;
         this.venue = venue;
         this.result = result;
         this.status = status;
-<<<<<<< HEAD
         this.winnerTeam = new Team();
-=======
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
         this.winnerTeam.setTeamId(winnerTeamId);
     }
 
     public Match(Integer firstTeamId, Integer secondTeamId, Date matchDate, String venue, String result, String status,
     Integer winnerTeamId, List<TicketBooking> ticketBookings) {
-<<<<<<< HEAD
         this.firstTeam = new Team();
         this.firstTeam.setTeamId(firstTeamId);
         this.secondTeam = new Team();
-=======
         this.firstTeam.setTeamId(firstTeamId);
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
         this.secondTeam.setTeamId(secondTeamId);
         this.matchDate = matchDate;
         this.venue = venue;
         this.result = result;
         this.status = status;
-<<<<<<< HEAD
         this.winnerTeam = new Team();
-=======
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
         this.winnerTeam.setTeamId(winnerTeamId);
         this.ticketBookings = ticketBookings;
     }
@@ -138,22 +108,17 @@ public class Match
     public Match(Integer matchId, Integer firstTeamId, Integer secondTeamId, Date matchDate, String venue, String result,
             String status, Integer winnerTeamId, List<TicketBooking> ticketBookings) {
         this.matchId = matchId;
-<<<<<<< HEAD
+
         this.firstTeam = new Team();
         this.firstTeam.setTeamId(firstTeamId);
         this.secondTeam = new Team();
-=======
-        this.firstTeam.setTeamId(firstTeamId);
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
+       // this.firstTeam.setTeamId(firstTeamId);
         this.secondTeam.setTeamId(secondTeamId);
         this.matchDate = matchDate;
         this.venue = venue;
         this.result = result;
         this.status = status;
-<<<<<<< HEAD
         this.winnerTeam = new Team();
-=======
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
         this.winnerTeam.setTeamId(winnerTeamId);
         this.ticketBookings = ticketBookings;
     }

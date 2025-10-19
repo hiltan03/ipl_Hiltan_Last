@@ -50,10 +50,7 @@ public class Cricketer implements Comparable<Cricketer>
     // Without Primary Key Constructor
     public Cricketer(Integer teamId, String cricketerName, Integer age, String nationality, Integer experience, String role,
     Integer totalRuns, Integer totalWickets) {
-<<<<<<< HEAD
         this.team = new Team();
-=======
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
         this.team.setTeamId(teamId);
         this.cricketerName = cricketerName;
         this.age = age;
@@ -67,10 +64,7 @@ public class Cricketer implements Comparable<Cricketer>
     public Cricketer(Integer cricketerId, Integer teamId, String cricketerName, Integer age, String nationality, Integer experience,
             String role, Integer totalRuns, Integer totalWickets) {
         this.cricketerId = cricketerId;
-<<<<<<< HEAD
         this.team = new Team();
-=======
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
         this.team.setTeamId(teamId);
         this.cricketerName = cricketerName;
         this.age = age;

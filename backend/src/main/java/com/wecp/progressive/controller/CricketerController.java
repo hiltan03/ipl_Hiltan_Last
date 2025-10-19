@@ -46,11 +46,8 @@ public class CricketerController {
     public ResponseEntity<Cricketer> getCricketerById(@PathVariable int cricketerId) {
         try
         {
-<<<<<<< HEAD
             // Cricketer cricketer = new Cricketer();
             // cricketer.setCricketerId(cricketerId);
-=======
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
             return new ResponseEntity<>(cricketerServiceImplJpa.getCricketerById(cricketerId), HttpStatus.OK);
         }
         catch(SQLException sqlEx)
@@ -79,10 +76,7 @@ public class CricketerController {
     public ResponseEntity<Void> updateCricketer(@PathVariable int cricketerId, @RequestBody Cricketer cricketer) {
         try
         {
-<<<<<<< HEAD
             cricketer.setCricketerId(cricketerId);
-=======
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
             cricketerServiceImplJpa.updateCricketer(cricketer);
             return new ResponseEntity<>(HttpStatus.OK);
         }

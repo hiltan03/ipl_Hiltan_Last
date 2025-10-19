@@ -78,10 +78,7 @@ public class MatchController {
     {
         try
         {
-<<<<<<< HEAD
             match.setMatchId(matchId);
-=======
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
             matchService.updateMatch(match);
             return new ResponseEntity<>(HttpStatus.OK);
         }

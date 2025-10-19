@@ -4,10 +4,9 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import com.wecp.progressive.repository.CricketerRepository;
-<<<<<<< HEAD
+
 import com.wecp.progressive.repository.TeamRepository;
-=======
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
+
 import com.wecp.progressive.service.CricketerService;
 import com.wecp.progressive.entity.*;
 import com.wecp.progressive.exception.TeamCricketerLimitExceededException;
@@ -21,10 +20,8 @@ import java.sql.SQLException;
 public class CricketerServiceImplJpa implements CricketerService
 {
     private CricketerRepository cricketerRepository;
-<<<<<<< HEAD
+
     @Autowired private TeamRepository teamRepository;
-=======
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
 
     @Autowired
     public CricketerServiceImplJpa(CricketerRepository cricketerRepository) {
@@ -74,19 +71,16 @@ public class CricketerServiceImplJpa implements CricketerService
     {
         //CricketerService.super.updateCricketer(cricketer);
 
-<<<<<<< HEAD
         Cricketer cricketerObj = cricketerRepository.findById(cricketer.getCricketerId()).orElseThrow(()->new IllegalArgumentException("Cricketer not found"));
         Team newTeam = teamRepository.findById(cricketer.getTeam().getTeamId()).orElseThrow(()-> new IllegalArgumentException("Team not found"));
         cricketer.setTeam(newTeam);
        // cricketerObj.setCricketerId(cricketer.getCricketerId());
+        //cricketerObj.setCricketerName(cricketer.getCricketerName());
+       // cricketerObj.getTeam().setTeamId(cricketer.getTeam().getTeamId());
+       // Cricketer cricketerObj = cricketerRepository.findById(cricketer.getCricketerId()).get();
+       // cricketerObj.setCricketerId(cricketer.getCricketerId());
         cricketerObj.setCricketerName(cricketer.getCricketerName());
        // cricketerObj.getTeam().setTeamId(cricketer.getTeam().getTeamId());
-=======
-        Cricketer cricketerObj = cricketerRepository.findById(cricketer.getCricketerId()).get();
-        cricketerObj.setCricketerId(cricketer.getCricketerId());
-        cricketerObj.setCricketerName(cricketer.getCricketerName());
-        cricketerObj.getTeam().setTeamId(cricketer.getTeam().getTeamId());
->>>>>>> 82c214e50561eb199afcbab5acc14f243bf82b74
         cricketerObj.setAge(cricketer.getAge());
         cricketerObj.setNationality(cricketer.getNationality());
         cricketerObj.setExperience(cricketer.getExperience());
